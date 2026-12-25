@@ -31,8 +31,12 @@ cd ghidra-wizard-school
 ./game/year1
 ```
 
+![The game: the Sorting Hat picks a house, then the menu shows five puzzles](docs/images/game-year1.png)
+
 Then print the [spellbook](docs/spellbook-year1.html) (open it in a browser), and open `game/year1` in Ghidra.
 [docs/setup.md](docs/setup.md) covers installing everything.
+
+![The cover page of the printable spellbook](docs/images/spellbook-year1.png)
 
 The hat picks your house by luck, and you can say yes or no. To choose for yourself, find its secret words.
 Points are saved in `~/.local/share/ghidra-wizard-school/`. Start again with `./game/year1 --reset`.
