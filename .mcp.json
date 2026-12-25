@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ghidra": {
+      "type": "stdio",
+      "command": "ghidra-mcp",
+      "args": ["--ghidra-server", "http://127.0.0.1:8080/"]
+    }
+  }
+}

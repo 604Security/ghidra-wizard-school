@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.pyc
+# Ghidra projects
+*.gpr
+*.rep/
+*.lock
+*.lock~
+.claude/settings.local.json
